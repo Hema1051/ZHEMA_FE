@@ -1,0 +1,4 @@
+@EndUserText.label: 'ABAP TO BAS CONNECT'
+define service ZSD_TRAVEL_BASCONNECT {
+  expose ZC_TRAVEL_BASCONNECT;
+}
